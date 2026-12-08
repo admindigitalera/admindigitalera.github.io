@@ -8,24 +8,31 @@
 </head>
 <body>
 <h1>Política de privacidad de Versátil Viral</h1>
-<p>Última actualización: 3 de diciembre de 2026</p>
+<p>Última actualización: 7 de diciembre de 2026</p>
 
 <h2>Quién la usa</h2>
 <p>Versátil Viral es una herramienta privada que solo usa su propietario, con sus propias cuentas. No tiene usuarios externos.</p>
 
 <h2>Qué datos usa</h2>
 <ul>
-<li><strong>YouTube (API de datos de YouTube):</strong> permiso para subir vídeos (<code>youtube.upload</code>) y para leer
-la información básica del propio canal (<code>youtube.readonly</code>), con el fin de publicar y programar los vídeos del
-propietario y evitar duplicados.</li>
-<li>De forma equivalente, y solo si el propietario las conecta, las APIs oficiales de Instagram, Facebook y TikTok para
-publicar en sus propias cuentas.</li>
+<li><strong>YouTube (API de datos de YouTube):</strong> permiso para subir vídeos (<code>youtube.upload</code>), para leer
+la información básica del propio canal (<code>youtube.readonly</code>) y para gestionar los vídeos del propio canal
+(<code>youtube.force-ssl</code>), con el fin de publicar y programar los vídeos del propietario, cambiar o cancelar su
+fecha de publicación y evitar duplicados.</li>
+<li><strong>Facebook (API Graph de Meta):</strong> permisos <code>pages_show_list</code>, <code>pages_read_engagement</code>
+y <code>pages_manage_posts</code>, usados únicamente sobre la página de Facebook del propietario para subir, programar y
+publicar sus propios vídeos como Reels y comprobar su estado de publicación. Los datos que se manejan son: el identificador
+de la página, el token de acceso de la página, el identificador de cada Reel publicado, el título y la descripción de cada
+vídeo (redactados por el propietario) y la fecha y el estado de su publicación.</li>
+<li>No se accede a seguidores, comentarios, mensajes, estadísticas de terceros ni datos personales de otras personas.</li>
+<li>Instagram y TikTok no están conectados. Si se conectan en el futuro, esta política se actualizará antes.</li>
 </ul>
 
 <h2>Cómo se guardan</h2>
 <p>Los tokens de acceso viajan siempre por HTTPS y se guardan con acceso restringido en un servidor privado del propietario.
 No se venden, no se comparten con terceros, no se usan para publicidad ni para entrenar modelos de IA. Solo se registra
-qué vídeo se publicó, dónde y cuándo.</p>
+qué vídeo se publicó, dónde y cuándo. Los tokens se conservan mientras el acceso siga autorizado; el registro de
+publicaciones, mientras la herramienta esté en uso.</p>
 
 <h2>Uso de los servicios de YouTube</h2>
 <p>Esta herramienta usa los Servicios API de YouTube. Al usarla se aceptan las
@@ -33,18 +40,32 @@ qué vídeo se publicó, dónde y cuándo.</p>
 <a href="https://policies.google.com/privacy">Política de privacidad de Google</a>. El acceso puede revocarse en cualquier
 momento en <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
 
+<h2>Uso de los servicios de Meta</h2>
+<p>La integración con Facebook usa la plataforma de Meta y se rige por las
+<a href="https://developers.facebook.com/terms/">Condiciones de la plataforma de Meta</a> y la
+<a href="https://www.facebook.com/privacy/policy/">Política de privacidad de Meta</a>. El acceso puede retirarse en
+cualquier momento desde la configuración de Facebook (Integraciones comerciales / Aplicaciones y sitios web).</p>
+
 <h2>Eliminación</h2>
-<p>Al revocar el acceso, los tokens dejan de funcionar y se borran del servidor.</p>
+<p>Al revocar el acceso, los tokens dejan de funcionar y se borran del servidor. Las instrucciones completas para solicitar
+la eliminación de los datos están en
+<a href="eliminacion-datos.html">Instrucciones de eliminación de datos</a>.</p>
 
 <h2>Contacto</h2>
 <p>A través del repositorio de este sitio en GitHub.</p>
 
 <hr>
-<p><em>English summary: Versátil Viral is a private, owner-only tool. It uses the YouTube API Services (and, if
-connected, Instagram, Facebook and TikTok APIs) only to publish the owner's own videos to the owner's own accounts.
-Tokens are stored on the owner's private server, never sold or shared. See the
-<a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and
-<a href="https://policies.google.com/privacy">Google Privacy Policy</a>; revoke access at
-myaccount.google.com/permissions.</em></p>
+<p><em>English summary: Versátil Viral is a private, owner-only tool. It uses the YouTube API Services and the Meta Graph
+API (Facebook Pages permissions <code>pages_show_list</code>, <code>pages_read_engagement</code>,
+<code>pages_manage_posts</code>) only to publish and schedule the owner's own videos on the owner's own YouTube channel
+and Facebook Page (as Reels). It stores only the Page ID, the access tokens, the IDs of published videos and when and where
+each was published. It does not access followers, comments, messages or other people's data. Tokens are stored on the
+owner's private server, never sold or shared. Instagram and TikTok are not connected. See the
+<a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>,
+<a href="https://policies.google.com/privacy">Google Privacy Policy</a>,
+<a href="https://developers.facebook.com/terms/">Meta Platform Terms</a> and
+<a href="https://www.facebook.com/privacy/policy/">Meta Privacy Policy</a>; revoke access at
+myaccount.google.com/permissions or in Facebook settings. Data deletion instructions:
+<a href="eliminacion-datos.html">eliminacion-datos.html</a>.</em></p>
 </body>
 </html>
